@@ -3,5 +3,109 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
+    "appproject-controls-lib": {
+      "projectType": "library",
+      "root": "projects/appproject-controls-lib",
+      "sourceRoot": "projects/appproject-controls-lib/src",
+      "prefix": "kb",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/appproject-controls-lib/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/appproject-controls-lib/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "projects/appproject-controls-lib/tsconfig.spec.json"
+          }
+        }
+      }
+    },
+    "appproject-core-lib": {
+      "projectType": "library",
+      "root": "projects/appproject-core-lib",
+      "sourceRoot": "projects/appproject-core-lib/src",
+      "prefix": "kb",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/appproject-core-lib/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/appproject-core-lib/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "projects/appproject-core-lib/tsconfig.spec.json"
+          }
+        }
+      }
+    },
+    "appproject-entity-lib": {
+      "projectType": "library",
+      "root": "projects/appproject-entity-lib",
+      "sourceRoot": "projects/appproject-entity-lib/src",
+      "prefix": "kb",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/appproject-entity-lib/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/appproject-entity-lib/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "projects/appproject-entity-lib/tsconfig.spec.json"
+          }
+        }
+      }
+    },
+    "appproject-utils-lib": {
+      "projectType": "library",
+      "root": "projects/appproject-utils-lib",
+      "sourceRoot": "projects/appproject-utils-lib/src",
+      "prefix": "kb",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/appproject-utils-lib/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/appproject-utils-lib/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "projects/appproject-utils-lib/tsconfig.spec.json"
+          }
+        }
+      }
+    }
   }
 }

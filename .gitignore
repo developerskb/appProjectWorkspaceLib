@@ -41,3 +41,9 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Projetos
+/projects/appproject-controls-lib/node_modules
+/projects/appproject-utils-lib/node_modules
+/projects/appproject-entity-lib/node_modules
+/projects/appproject-core-lib/node_modules

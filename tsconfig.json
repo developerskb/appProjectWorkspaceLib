@@ -3,6 +3,20 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+    "paths": {
+      "appproject-controls-lib": [
+        "./dist/appproject-controls-lib"
+      ],
+      "appproject-core-lib": [
+        "./dist/appproject-core-lib"
+      ],
+      "appproject-entity-lib": [
+        "./dist/appproject-entity-lib"
+      ],
+      "appproject-utils-lib": [
+        "./dist/appproject-utils-lib"
+      ]
+    },
     "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
@@ -22,5 +36,31 @@
     "typeCheckHostBindings": true,
     "strictTemplates": true
   },
-  "files": []
+  "files": [],
+  "references": [
+    {
+      "path": "./projects/appproject-controls-lib/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/appproject-controls-lib/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/appproject-core-lib/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/appproject-core-lib/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/appproject-entity-lib/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/appproject-entity-lib/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/appproject-utils-lib/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/appproject-utils-lib/tsconfig.spec.json"
+    }
+  ]
 }
