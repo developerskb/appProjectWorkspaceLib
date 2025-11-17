@@ -1,0 +1,203 @@
+@keyframes shake {
+    0% { transform: translate(20px); }
+    20% { transform: translate(-20px); }
+    40% { transform: translate(10px); }
+    60% { transform: translate(-10px); }
+    80% { transform: translate(4px); }
+    100% { transform: translate(0px); }
+}
+/* animação de erro */
+.error-input,
+.error-shake {
+    ion-label {
+        color: red !important;
+    }
+    ion-input {
+        border: 1px solid red !important;
+    }
+}
+.error-shake {
+    ion-input {
+        animation: shake 0.4s 1 linear;
+    }
+}
+
+ion-label {
+    margin-bottom: var(--label-margin-bottom, 4px) !important;
+    color: var(--label-color, initial);
+    /* não precisa, porque desbilitado tem que ficar mais opaco */
+    //opacity: 1 !important;
+}
+
+ion-item {
+    ion-label {
+        overflow: initial !important;        
+    }
+}
+
+ion-input {
+    background: var(--input-color, white);
+    padding-left: 2px !important;    
+    border: 1px solid darkgray;
+    border-radius: 4px;    
+    width: 100%;
+    margin-top: 2px;    
+    max-height: 30px;
+    min-height: 30px;
+    transition: .2s ease;
+    color: var(--input-font-color, black);
+    //font-size: small;
+}
+
+// ion-input:disabled {
+//     opacity: 0.3 !important;
+// }
+
+/*
+input:focus {
+    ion-input {
+        border: 1px solid lightblue !important;
+    }
+    ion-label{
+        --color: blue !important;
+    }
+}
+*/
+
+.has-focus {
+    border: 1px solid var(--input-focus-border-color, lightblue) !important;
+}
+
+.item-has-focus {
+    //border: 2px solid lightblue !important;
+    //--label-focus-color: blue;    
+    ion-label {
+        color: var(--label-focus-color, blue) !important;
+    }
+    /*
+    ion-input, ion-textarea {
+        border: 2px solid lightblue !important;
+    }
+    */
+}
+
+
+// .native-input:disabled {
+//     opacity: 0.9 !important;
+// }
+
+// .native-input[disabled].sc-ion-input-md {
+//     opacity: 1 !important;
+// }
+
+
+// ion-input {
+//     input:disabled {
+//         opacity: 0.8;
+//     }
+//     //cursor: not-allowed;
+//   }
+
+.no-padding-end {
+    --inner-padding-end: 0;
+}
+
+.no-padding-start {
+    --padding-start: 0px;
+}
+
+.item-inner {
+    padding-right: 0px !important;
+}
+
+/*
+.has-focus {
+    border: 1px solid var(--ion-color-bluetool);
+}
+*/
+
+.padding {
+    /*--inner-padding-end: auto; --padding-start: auto;*/
+    padding: auto;
+    padding-left: 0px;
+}
+
+.no-padding {
+    --inner-padding-end: 0px; --padding-start: 0px !important;    
+    --padding-bottom: 0px;
+    --inner-padding-bottom: 0px;
+    //height: 55px !important;
+    height: auto !important;
+    --min-height: auto !important;
+}
+
+.no-padding-no-height {
+    --inner-padding-end: 0px; --padding-start: 0px;    
+    --padding-bottom: 0px;
+    --inner-padding-bottom: 0px;    
+}
+
+.padding-top {
+    --padding-top: 0px;
+}
+
+.input-login {
+    height: 36px;
+}
+
+.modal-editar {
+    ion-label {
+        min-width: 80px;
+    }
+}
+.modal-vldt-editar {
+    margin-left: 80px;
+}
+
+.label-right {
+    ion-label{
+       transform-origin: right top;
+       align-self: flex-end;    
+       margin-bottom: 4% !important;
+    }
+}
+
+.align-to-right {
+    ion-label {
+        position: relative;
+        left: 25%;
+        text-align: end;
+    }
+}
+
+.error-message {
+    font-size: small;
+    color: var(--error-text-color, rgb(212, 79, 79));
+    margin-left: 15px;    
+}
+/* opacidade da label quando estiver desabilitado*/
+.item-interactive-disabled ion-label {
+    //opacity: 0.6;
+    opacity: var(--item-disabled-opacity, 0.6);
+}
+
+// .item-interactive-disabled input {
+//     opacity: 1 !important;
+// }
+
+//opcidade funciona
+.native-input[disabled] {
+    opacity: 0.6 !important;
+    //opacity: var(--item-disabled-opacity, 0.6) !important;    
+    background-color: transparent;
+    //color: var(--ion-color-medium); // #999999
+  }
+
+
+.item-label-stacked {
+    --min-height: auto;
+}
+
+.tipObrigatorio {
+    opacity: 0.4;
+}

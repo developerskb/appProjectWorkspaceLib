@@ -1,9 +1,10 @@
 {
   "name": "appproject-controls-lib",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "peerDependencies": {
     "@angular/common": "^20.3.0",
-    "@angular/core": "^20.3.0"
+    "@angular/core": "^20.3.0",
+    "@ionic/angular": "^8.0.0"
   },
   "dependencies": {
     "tslib": "^2.3.0"

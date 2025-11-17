@@ -1,1 +1,8 @@
-<p>input-text works!</p>
+<div>
+    <ion-item lines="none" #itemInput>
+    <ion-label class="label-focus" [position]="labelPosition">{{ label }}</ion-label>
+    <ion-input #inputText [type]="type" [placeholder]="placeholder" [readonly]="readonly"
+      (input)="writeValue(inputText.value, type)" [value]="data" (ionBlur)="onBlur()" (ionFocus)="entered()">
+    </ion-input>
+  </ion-item>
+</div>

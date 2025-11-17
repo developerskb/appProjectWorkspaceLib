@@ -61,6 +61,6 @@
     },
     {
       "path": "./projects/appproject-utils-lib/tsconfig.spec.json"
-    }
+    },    
   ]
 }
